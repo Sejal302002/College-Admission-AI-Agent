@@ -2,61 +2,89 @@
 # College Admission Agent (RAG-Based)
 
 ## Overview
-The College Admission Agent is an AI-powered solution that leverages Retrieval-Augmented Generation (RAG) to provide instant and accurate responses to student admission queries. 
-It retrieves information from institutional databases and official sources regarding admission policies, eligibility criteria, courses, fees, and deadlines.
+The **College Admission Agent** is an AI-powered assistant designed to simplify and enhance the student admission process.  
+Using **Retrieval-Augmented Generation (RAG)**, it retrieves and summarizes real-time data on admission policies, eligibility criteria, course options, fees, and important deadlines.  
 
-This project is built using IBM Cloud Lite services and IBM Granite model.
+This project leverages **IBM Cloud Lite Services** and the **IBM Granite Model** to provide accurate and instant responses to student queries.
+
+---
 
 ## Features
-- Real-time query handling for students.
-- Summarized and detailed admission information.
-- Course selection and application guidance.
-- FAQs and important deadlines retrieval.
-- AI-powered natural language responses.
+- Instant answers to admission-related queries.
+- Course selection guidance and eligibility checks.
+- Fee structure details and deadline reminders.
+- Summarized and detailed information retrieval.
+- Built with IBM Cloud Lite and Granite AI.
+
+---
 
 ## Technology Stack
-- Python 3.x
-- IBM Cloud Lite Services
-- IBM Granite Model
-- Retrieval-Augmented Generation (RAG)
-- Flask / FastAPI (for API deployment)
-- LangChain / LlamaIndex (for document retrieval)
-- Vector Database (e.g., FAISS / Pinecone / ChromaDB)
+- **Programming Language:** Python 3.x  
+- **AI & NLP:** IBM Granite, LangChain, Retrieval-Augmented Generation (RAG)  
+- **Framework:** Flask / FastAPI  
+- **Database:** FAISS / ChromaDB / Pinecone (Vector Database)  
+- **Cloud Services:** IBM Cloud Lite, Watsonx AI Studio  
+
+---
 
 ## Installation
-1. Clone this repository:
-   ```bash
-   git clone <your-github-repo-link>
-   cd college-admission-agent
-   ```
 
-2. Create a virtual environment and activate it:
-   ```bash
-   python -m venv venv
-   source venv/bin/activate   # Linux/Mac
-   venv\Scripts\activate    # Windows
-   ```
+### 1. Clone Repository
+```bash
+git clone <your-github-repo-link>
+cd college-admission-agent
+```
 
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 2. Create Virtual Environment
+```bash
+python -m venv venv
+source venv/bin/activate   # Linux/Mac
+venv\Scripts\activate      # Windows
+```
 
-4. Run the application:
-   ```bash
-   python app.py
-   ```
+### 3. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run Application
+```bash
+python app.py
+```
+
+---
 
 ## Usage
-- Ask natural language questions like:
-  - "What is the eligibility for B.Tech?"
-  - "What are the admission deadlines for MBA?"
-  - "How much is the application fee?"
+Once the application is running, students can ask:
+- "What are the eligibility criteria for B.Tech?"
+- "What is the last date to apply for MBA?"
+- "What is the fee structure for B.Des?"
+
+---
+
+## Project Structure
+```
+college-admission-agent/
+│
+├── app.py                  # Main application
+├── requirements.txt        # Python dependencies
+├── README.md               # Project documentation
+└── data/                   # Admission data sources (if any)
+```
+
+---
+
+## Certifications
+- [[IBM Getting Started with AI - Credly Certificate](https://www.credly.com/users/your-certificate-link)](https://www.credly.com/earner/earned/share/55ba1791-0c8d-49d6-a180-b950f9873301)
+
+---
 
 ## Future Scope
-- Voice-enabled admission assistant
-- AI-powered document verification
-- Integration with multiple institutions
+- Voice-enabled assistant for admissions.
+- AI-based document verification.
+- Integration with multiple universities.
+
+---
 
 ## License
-This project is for educational and hackathon purposes.
+This project is for educational and hackathon purposes only.
