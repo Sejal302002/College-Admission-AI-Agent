@@ -1,0 +1,11 @@
+
+flask
+langchain
+openai
+ibm-watson
+ibm-cloud-sdk-core
+faiss-cpu
+chromadb
+pandas
+numpy
+requests
